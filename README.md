@@ -5,10 +5,13 @@
   <br>
 </h1>
 
-<h4 align="center">CORS Misconfiguration Scanner</h4>
+<h4 align="center">CORS Misconfiguration Scanner (white/red theme)</h4>
 
 ## Overview
 CORS is a lightweight scanner that detects known misconfigurations in Cross-Origin Resource Sharing (CORS) implementations. It performs both active and passive checks, including preflight (OPTIONS) probing, and reports findings in a concise, CI-friendly format.
+
+## Screenshot
+![screenshot](https://google.com)
 
 ## Requirements
 - Python 3.7+
